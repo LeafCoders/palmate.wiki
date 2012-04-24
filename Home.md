@@ -1,1 +1,4 @@
-Welcome to the palmate wiki!
+Välkommen till palmate wiki!
+
+Kommande mål
+
