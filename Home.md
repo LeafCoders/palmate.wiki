@@ -1,4 +1,4 @@
-Välkommen till palmate wiki!
+Välkommen till Palmate wiki!
 
-[Road map - Kommande mål](Road%20map)
+[Milestones](Milestones)
 
