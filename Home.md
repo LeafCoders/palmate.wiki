@@ -1,4 +1,4 @@
 Välkommen till palmate wiki!
 
-[Road map - Kommande mål](Road map)
+[Road map - Kommande mål](Road%20map)
 
