@@ -1,0 +1,1 @@
+[More Plugins](http://more-plugins.se/) kan vara en bra grund för att skapa en post för predikningar.
