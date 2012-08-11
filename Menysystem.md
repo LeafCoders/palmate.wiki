@@ -53,4 +53,51 @@
   * Alpha - Podcast
 
 ## Förslag till ny webplats
-Todo...
+* Undervisning
+ * Predikningar
+ * Bibelstudier
+ * Teman
+ * Material
+ * Boktips
+* Bön & Lovsång
+ * Bön
+ * Vox Deo
+ * Brasset
+ * Kom Helige Ande
+ * Konserter
+* Barn & Unga vuxna
+ * Barn- & babyrytmik
+ * Löfteslandet
+ * Barnkören Högtryck
+ * Scout
+ * Enter
+ * TeenStreet
+ * Fritids
+ * Läger
+* Vuxna
+ * Cellgrupp
+ * RPG 65+
+ * Äktenskapskurs
+ * Steg in i församlingen
+ * Smittande tro
+* Närmission
+ * Alpha
+ * Cafébussen
+ * Kvinnofrukost
+* Församlingen
+ * Vi tror på
+ * Vårt sammanhang
+ * Historik
+ * Visionen
+ * Personal
+ * Församlingsledningen
+ * Råden
+ * Läger
+ * Aktivitetsbank
+ * Lediga tjänster
+* Kyrkan
+ * Konferens
+ * Café
+ * Minigolf
+ * Motion
+ * Hitta hit
